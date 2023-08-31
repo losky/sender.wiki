@@ -1,1 +1,1 @@
-Welcome to the sender wiki!
+sender是一款可以通过配置文件实现发送短信、邮件等消息的工具； 目前支持的短信网关配置、邮箱发送配置
